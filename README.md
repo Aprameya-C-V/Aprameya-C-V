@@ -4,7 +4,7 @@
 
 I build and deploy agentic and generative AI systems on cloud infrastructure, from fine-tuning and GPU serving to the networking and Terraform underneath. Most of what follows is measured rather than described: every repository ships its own benchmark, and the result that did not work is reported next to the one that did.
 
-[Portfolio](https://aprameyacv.site) · [LinkedIn](https://www.linkedin.com/in/aprameyacv/) · [Hugging Face](https://huggingface.co/apracv) · [Email](mailto:aprameyacv01@gmail.com)
+[Portfolio](https://aprameyacv.com) · [LinkedIn](https://www.linkedin.com/in/aprameyacv/) · [Hugging Face](https://huggingface.co/apracv) · [Email](mailto:aprameyacv01@gmail.com)
 
 ## Featured repositories
 
