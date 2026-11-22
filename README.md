@@ -25,11 +25,6 @@ Also: [autonomous-clinical-data-pipeline](https://github.com/Aprameya-C-V/autono
 - **Cloud and infrastructure:** AWS, Google Cloud, OCI (Enterprise AI, Dedicated AI Clusters, OKE, landing zones, VCN, IAM, disaster recovery), Terraform
 - **DevOps and languages:** Linux, Docker, Kubernetes (K3s, OKE), Helm, Prometheus, CI/CD; Python, TypeScript, SQL
 
-## Recognition
-
-- **Mastery Award**, Oracle EMEA TE Recognition Program, for a trademark platform serving hundreds of thousands of images.
-- **EMEA Regional Winner and Global Top 15** of 150+ teams, Oracle internal hackathon, with a real-time speech-to-speech voice agent.
-
 ---
 
 <sub>Bengaluru, India · open to applied AI and forward-deployed engineering roles.</sub>
