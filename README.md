@@ -1,30 +1,36 @@
 # Aprameya C V
 
-**AI engineer at Oracle** · Bengaluru, India
+**Forward Deployed AI Engineer**
 
-I build and deploy agentic and generative AI systems on cloud infrastructure, from fine-tuning and GPU serving to the networking and Terraform underneath. Most of what follows is measured rather than described: every repository ships its own benchmark, and the result that did not work is reported next to the one that did.
+At Oracle, I work with customers across EMEA to build AI applications and the cloud infrastructure they run on. I work on search, workflow automation and model serving, from the first prototype through production deployment on OCI.
 
-[Portfolio](https://aprameyacv.com) · [LinkedIn](https://www.linkedin.com/in/aprameyacv/) · [Hugging Face](https://huggingface.co/apracv) · [Email](mailto:aprameyacv01@gmail.com)
+My independent projects explore how to serve models faster, evaluate their reliability and improve search across Indian languages.
 
-## Featured repositories
+[Portfolio](https://aprameyacv.com) · [Hugging Face](https://huggingface.co/apracv) · [LinkedIn](https://www.linkedin.com/in/aprameyacv/) · [Email](mailto:aprameyacv01@gmail.com)
 
-| Repository | What it does | Result |
-|---|---|---|
-| [**pramana**](https://github.com/Aprameya-C-V/pramana) | Open-source 2B and 0.8B decision models that return a probability for every option plus a separate confidence score. LoRA on soft gold labels, decoupled calibration, 0.8B to 2B cascade. | 80% accuracy across 2,000 decisions, 0.038 confidence calibration error |
-| [**hbc-rag**](https://github.com/Aprameya-C-V/hbc-rag) | Agentic RAG for legal contract QA: planner and verifier under a hop cap, pgvector HNSW and full-text retrieval fused by reciprocal rank fusion, with a paired evaluation harness. | Four passages per hop instead of one raised clause hit from 47% to 58% and halved median latency |
-| [**cg-bi**](https://github.com/Aprameya-C-V/cg-bi) | Two-tier multimodal cascade for wind turbine blade inspection: a cheap model labels every image, the uncertain 36% escalate to a stronger one. | 92% critical-defect recall at 47% of the strong tier's cost |
-| [**speclane**](https://github.com/Aprameya-C-V/speclane) | Reproducible vLLM serving profile for 27B FP8 and 9B models under agent-style traffic, with a baseline and one-change-at-a-time sweep. | Multi-token prediction lifted throughput from 78 to 175 tokens/s at no measured accuracy cost |
-| [**edge-ai-inference-engine-k3s**](https://github.com/Aprameya-C-V/edge-ai-inference-engine-k3s) | Quantized GGUF serving behind an OpenAI-compatible API on a CPU-only K3s cluster, Helm-packaged, with inference metrics driving pod autoscaling. | 14 to 16 tokens/second sustained, replicas scaled on inference load |
+## Selected work
 
-Also: [autonomous-clinical-data-pipeline](https://github.com/Aprameya-C-V/autonomous-clinical-data-pipeline) (HL7v2 and FHIR R4 ingestion), [demand-forecasting-platform](https://github.com/Aprameya-C-V/demand-forecasting-platform) (scheduled retraining, champion and challenger promotion, drift monitoring) and [agentic-supply-chain-operations-platform](https://github.com/Aprameya-C-V/agentic-supply-chain-operations-platform) (five-stage multi-agent workflow with an evaluation harness).
+| Project | What I built and measured |
+| --- | --- |
+| [SpecLane](https://github.com/Aprameya-C-V/speclane) | Benchmarked vLLM serving configurations. With one active session on an H100, multi-token prediction raised throughput from 78 to 175 tokens/s for a 27B model. [Report](https://aprameyacv.com/reports/speclane/) |
+| [IndicGuard](https://github.com/Aprameya-C-V/IndicGuard) | Tested guardrails across 1,504 replies in ten Indian languages, Hinglish and English. In 80 confidentiality tests, Sarvam disclosed a synthetic code 64 times and Nemotron 21 times. [Report](https://aprameyacv.com/reports/indicguard/) |
+| [Kaveri](https://github.com/Aprameya-C-V/kaveri-embedding-45m) | Trained a 45.3M-parameter embedding model for search in 13 Indian languages and English, including queries typed in Latin script. [Model](https://huggingface.co/apracv/kaveri-embedding-45m) · [Report](https://aprameyacv.com/reports/kaveri/) |
+| [Cadence](https://github.com/Aprameya-C-V/cadence) | Built a voice agent that runs locally on CPU. On English EOT-Bench, learned turn detection cut delay from 1,600 to 1,373 ms at the same 5% false cutoff rate. [Report](https://aprameyacv.com/reports/cadence/) |
+| [Pramana](https://github.com/Aprameya-C-V/pramana) | Fine-tuned two decision models that report probabilities and confidence separately. The 2B model reached 80.05% accuracy across 2,000 test decisions. [Report](https://aprameyacv.com/reports/pramana/) |
 
-## What I work with
+## More projects
 
-- **Agents and RAG:** ADK, LangGraph, LangChain, Deep Agents, OpenAI SDK, MCP; hybrid retrieval, pgvector, guardrails, agent memory
-- **Inference and training:** vLLM, llama.cpp, speculative decoding, FP8 KV cache, CUDA, LoRA fine-tuning, Hugging Face
-- **Cloud and infrastructure:** AWS, Google Cloud, OCI (Enterprise AI, Dedicated AI Clusters, OKE, landing zones, VCN, IAM, disaster recovery), Terraform
-- **DevOps and languages:** Linux, Docker, Kubernetes (K3s, OKE), Helm, Prometheus, CI/CD; Python, TypeScript, SQL
+**Agents and retrieval**
 
----
+- [HBC-RAG](https://github.com/Aprameya-C-V/hbc-rag) compares retrieving one versus four passages per step on HotpotQA and MuSiQue.
+- [Supply chain operations](https://github.com/Aprameya-C-V/agentic-supply-chain-operations-platform) coordinates a five-stage LangGraph workflow with natural-language supervision and evaluation.
 
-<sub>Bengaluru, India · open to applied AI and forward-deployed engineering roles.</sub>
+**Inference and computer vision**
+
+- [Edge inference](https://github.com/Aprameya-C-V/edge-ai-inference-engine-k3s) serves quantized models on K3s and scales replicas using Prometheus metrics.
+- [CG-BI](https://github.com/Aprameya-C-V/cg-bi) routes uncertain wind turbine inspection images to a stronger model. On 75 images, the cascade achieved 92.3% critical defect recall.
+
+**Data platforms and MLOps**
+
+- [Demand forecasting](https://github.com/Aprameya-C-V/demand-forecasting-platform) retrains models on NYC taxi data, compares candidates with the deployed model and monitors drift.
+- [Clinical data pipeline](https://github.com/Aprameya-C-V/autonomous-clinical-data-pipeline) converts HL7v2 and FHIR R4 records into DuckDB tables and maps diagnoses to standard clinical codes.
