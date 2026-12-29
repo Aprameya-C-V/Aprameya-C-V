@@ -2,23 +2,23 @@
 
 **Forward Deployed AI Engineer**
 
-🚀 At Oracle, I work with customers across EMEA to build AI applications and the cloud infrastructure behind them—from first prototype to production on OCI. My work spans search, workflow automation and model serving.
+At Oracle, I work with customers across EMEA to build AI applications and the cloud infrastructure behind them—from first prototype to production on OCI. My work spans search, workflow automation and model serving.
 
-🔬 My independent projects explore faster model serving, model reliability and search across Indian languages.
+My independent projects explore faster model serving, model reliability and search across Indian languages.
 
 [Portfolio](https://aprameyacv.com) · [Hugging Face](https://huggingface.co/apracv) · [LinkedIn](https://www.linkedin.com/in/aprameyacv/) · [Email](mailto:aprameyacv01@gmail.com)
 
 ## 🧪 Selected work
 
-⚡ **[SpecLane](https://github.com/Aprameya-C-V/speclane)** — Benchmarked vLLM serving configurations. With one active session on an H100, multi-token prediction raised throughput from **78 to 175 tokens/s** for a 27B model. [Report](https://aprameyacv.com/reports/speclane/)
+**[SpecLane](https://github.com/Aprameya-C-V/speclane)** — Benchmarked vLLM serving configurations. With one active session on an H100, multi-token prediction raised throughput from **78 to 175 tokens/s** for a 27B model. [Report](https://aprameyacv.com/reports/speclane/)
 
-🛡️ **[IndicGuard](https://github.com/Aprameya-C-V/IndicGuard)** — Tested guardrails across **1,504 replies** in ten Indian languages, Hinglish and English. In 80 confidentiality tests, Sarvam disclosed a synthetic code 64 times and Nemotron 21 times. [Report](https://aprameyacv.com/reports/indicguard/)
+**[IndicGuard](https://github.com/Aprameya-C-V/IndicGuard)** — Tested guardrails across **1,504 replies** in ten Indian languages, Hinglish and English. In 80 confidentiality tests, Sarvam disclosed a synthetic code 64 times and Nemotron 21 times. [Report](https://aprameyacv.com/reports/indicguard/)
 
-🌐 **[Kaveri](https://github.com/Aprameya-C-V/kaveri-embedding-45m)** — Trained a 45.3M-parameter embedding model for search in **13 Indian languages and English**, including queries typed in Latin script. [Model](https://huggingface.co/apracv/kaveri-embedding-45m) · [Report](https://aprameyacv.com/reports/kaveri/)
+**[Kaveri](https://github.com/Aprameya-C-V/kaveri-embedding-45m)** — Trained a 45.3M-parameter embedding model for search in **13 Indian languages and English**, including queries typed in Latin script. [Model](https://huggingface.co/apracv/kaveri-embedding-45m) · [Report](https://aprameyacv.com/reports/kaveri/)
 
-🎙️ **[Cadence](https://github.com/Aprameya-C-V/cadence)** — Built a voice agent that runs locally on CPU. On English EOT-Bench, learned turn detection cut delay from **1,600 to 1,373 ms** at the same 5% false cutoff rate. [Report](https://aprameyacv.com/reports/cadence/)
+**[Cadence](https://github.com/Aprameya-C-V/cadence)** — Built a voice agent that runs locally on CPU. On English EOT-Bench, learned turn detection cut delay from **1,600 to 1,373 ms** at the same 5% false cutoff rate. [Report](https://aprameyacv.com/reports/cadence/)
 
-📊 **[Pramana](https://github.com/Aprameya-C-V/pramana)** — Fine-tuned two decision models that report probabilities and confidence separately. The 2B model reached **80.05% accuracy** across 2,000 test decisions. [Report](https://aprameyacv.com/reports/pramana/)
+**[Pramana](https://github.com/Aprameya-C-V/pramana)** — Fine-tuned two decision models that report probabilities and confidence separately. The 2B model reached **80.05% accuracy** across 2,000 test decisions. [Report](https://aprameyacv.com/reports/pramana/)
 
 ## 🗂️ More projects
 
